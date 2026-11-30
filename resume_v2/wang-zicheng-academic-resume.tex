@@ -1,182 +1,140 @@
-\documentclass[UTF8,a4paper,10pt]{ctexart}
-
-\usepackage[left=1.0cm,right=1.0cm,top=0.74cm,bottom=0.84cm]{geometry}
-\usepackage{fontspec}
+% !TEX program = pdflatex
+% Academic layout candidate v1, 2026-10-03. Original formal files are unchanged.
+% Standalone source: no external images, style files or bibliography files.
+% Visual references: Aras Gungore CV, Simple-CV, Swapnil Gandhi SoP.
+% Layout implemented in this file; applicant content comes from the existing TEX.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgtermes}
+\usepackage{newtxmath}
+\usepackage{microtype}
 \usepackage{xcolor}
-\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\definecolor{ink}{HTML}{151515}
+\definecolor{muted}{HTML}{555555}
+\definecolor{rulegray}{HTML}{777777}
+\hypersetup{hidelinks,pdfauthor={Zicheng Wang}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{\color{muted}\fontsize{8.5bp}{10bp}\selectfont\thepage\ /\ \pageref*{LastPage}}
+\raggedbottom
+
+\usepackage[a4paper,left=19mm,right=19mm,top=15mm,bottom=17mm,headheight=12bp,headsep=7mm,footskip=9mm]{geometry}
+\setlength{\headwidth}{\textwidth}
 \usepackage{tabularx}
 \usepackage{array}
-\usepackage{enumitem}
-\usepackage{hyperref}
-
-\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
-\IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}}{}
-\IfFontExistsTF{Microsoft YaHei}{\setCJKsansfont{Microsoft YaHei}}{}
-
-\definecolor{resumeblue}{HTML}{163B52}
-\definecolor{resumeaccent}{HTML}{805A32}
-\definecolor{softline}{HTML}{DCE5EA}
-\definecolor{textgray}{HTML}{536270}
-\definecolor{panelbg}{HTML}{F3F6F8}
-
-\hypersetup{colorlinks=true, urlcolor=resumeblue}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\setlength{\tabcolsep}{3.2pt}
-\renewcommand{\arraystretch}{1.06}
-\setlist[itemize]{leftmargin=1.3em, itemsep=0.07em, topsep=0.08em, parsep=0pt}
-\setlist[enumerate]{leftmargin=1.5em, itemsep=0.06em, topsep=0.06em, parsep=0pt}
-
-\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\hypersetup{pdftitle={Zicheng Wang - Academic CV - Candidate v1},pdfsubject={September 2027 research-degree applications}}
+\setlength{\parskip}{4bp}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-
-\newcommand{\sectiontitle}[1]{%
-  \par\vspace{0.48em}
-  {\sffamily\bfseries\fontsize{12.5pt}{15pt}\selectfont\color{resumeblue}#1}\par\nobreak
-  \vspace{-0.1em}{\color{softline}\rule{\linewidth}{0.55pt}}\par\nobreak\vspace{0.12em}
-}
-\newcommand{\field}[2]{\textbf{#1：} & #2}
-\newcommand{\entryhead}[3]{{\sffamily\bfseries\color{resumeblue}#1}\hfill {\color{textgray}#2}\quad {\small\color{textgray}#3}\par\nobreak}
-\newcommand{\tightgap}{\vspace{-0.15em}}
-\newcommand{\metriccell}[2]{{\sffamily\bfseries\color{resumeaccent}#1}\par{\fontsize{8.1pt}{10.4pt}\selectfont\color{textgray}#2}}
-
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{105bp}}
+\newcommand{\cvsection}[1]{\par\addvspace{8bp}\Needspace{3\baselineskip}{\fontsize{12bp}{14bp}\selectfont\scshape #1\par}\nobreak\vspace{2bp}\nobreak{\color{rulegray}\hrule height 0.35bp}\nobreak\vspace{4bp}}
+\newcommand{\cvheading}[2]{\par\addvspace{3bp}\Needspace{4\baselineskip}\begin{tabularx}{\textwidth}{@{}Y R@{}}\textbf{#1} & {\fontsize{10.3bp}{13bp}\selectfont #2}\end{tabularx}\par\nobreak\vspace{-1bp}}
+\newcommand{\cvsubheading}[2]{\begin{tabularx}{\textwidth}{@{}Y R@{}}\textit{#1} & {\fontsize{10.3bp}{13bp}\selectfont\textit{#2}}\end{tabularx}\par\nobreak\vspace{-1bp}}
+\newcommand{\cvbullet}[1]{\par{\setlength{\parskip}{0pt}\hangindent=10bp\hangafter=1\noindent\makebox[10bp][l]{\textbullet}#1\par}\vspace{1bp}}
+\newcommand{\cvpublication}[2]{\par\addvspace{3bp}{\fontsize{10.7bp}{13.6bp}\selectfont\hangindent=14bp\hangafter=1\noindent\makebox[14bp][l]{#1.}#2\par}}
+\fancyhead[L]{\color{muted}\fontsize{8.5bp}{10bp}\selectfont Zicheng Wang}
+\fancyhead[R]{\color{muted}\fontsize{8.5bp}{10bp}\selectfont Academic CV}
+\fancyfoot[L]{\color{muted}\fontsize{8.5bp}{10bp}\selectfont Zicheng Wang\enspace |\enspace Academic CV}
+\fancypagestyle{firstpage}{\fancyhead{}}
 \begin{document}
-\fontsize{9.05pt}{11.8pt}\selectfont
+\fontsize{11bp}{14bp}\selectfont
+\color{ink}\raggedright
+\thispagestyle{firstpage}
+% ==================== EDIT DOCUMENT CONTENT BELOW ====================
+\begin{center}
+{\fontsize{25bp}{29bp}\selectfont\scshape Zicheng Wang\par}
+\vspace{4bp}
+{\fontsize{10.3bp}{13bp}\selectfont
+Undergraduate Researcher, School of Electrical and Information Engineering\\
+Changsha University of Science and Technology, China\\
+State Key Laboratory of Power Grid Disaster Prevention and Reduction\par}
+\vspace{4bp}
+{\fontsize{9.6bp}{12bp}\selectfont
+\href{mailto:202310080241@csust.edu.cn}{202310080241@csust.edu.cn}\enspace\textbar\enspace +86 190 7491 7487\enspace\textbar\enspace
+\href{https://wzgig.github.io/Zicheng-Wang.github.io/}{Academic website}\enspace\textbar\enspace
+\href{https://orcid.org/0009-0002-8612-2393}{ORCID}\enspace\textbar\enspace
+\href{https://github.com/wzgig}{GitHub}\par}
+\end{center}
+\vspace{-5bp}
+\cvsection{Research interests}
 
-\begin{minipage}[t]{0.76\linewidth}
-  \vspace{0pt}
-  {\sffamily\bfseries\fontsize{22pt}{25pt}\selectfont 王子成}\hfill
-  {\sffamily\bfseries\fontsize{13.5pt}{17pt}\selectfont 长沙理工大学 电气与信息工程学院}\par
-  \vspace{0.1em}
-  \hfill {\sffamily\fontsize{9.5pt}{12pt}\selectfont\color{textgray}电网防灾减灾全国重点实验室}\par
-  \vspace{0.08em}
-  {\color{resumeblue}\rule{\linewidth}{1.15pt}}\par
-  \vspace{0.25em}
-  {\sffamily\color{textgray}研究方向：高比例新能源电力系统建模、控制与分析 \quad AI+电力系统}\par
-  \vspace{0.45em}
-  \begin{tabularx}{\linewidth}{L{1.75cm}Y L{2.05cm}Y}
-    \field{性别}{男} & \field{出生年月}{2005 年 10 月 20 日}\\
-    \field{民族}{汉族} & \field{政治面貌}{入党积极分子}\\
-    \field{籍贯}{安徽省亳州市蒙城县} & \field{居住地}{广东省深圳市}\\
-    \field{电话}{19074917487} & \field{电子邮箱}{202310080241@csust.edu.cn}\\
-    \field{导师}{施星宇副教授、曹一家教授} & \field{人生格言}{后退原来是向前}\\
-  \end{tabularx}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.19\linewidth}
-  \vspace{0pt}
-  \centering
-  \setlength{\fboxsep}{2pt}
-  \fcolorbox{softline}{white}{\includegraphics[width=3.0cm,height=3.85cm,keepaspectratio]{photo.jpg}}
-\end{minipage}
+Modelling, control and stability analysis of power systems with high renewable penetration; AI applications in power-system modelling, analysis and simulation.
 
-\vspace{0.42em}
-{\setlength{\fboxsep}{5pt}\colorbox{panelbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
-\begin{tabularx}{\linewidth}{>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
-\metriccell{综合测评 24/424}{前 5\%} &
-\metriccell{第一作者论文 2 篇}{SCI 三区 + IEEE 会议} &
-\metriccell{全国性竞赛 4 项}{省部级竞赛 8 项} &
-\metriccell{软著 4 项}{全部已授权}
-\end{tabularx}
-}}}
+\cvsection{Education}
 
+\cvheading{Changsha University of Science and Technology}{Changsha, China}
+\cvsubheading{Undergraduate programme in Electrical Engineering and Automation}{Expected Jun 2027}
+School of Electrical and Information Engineering. GPA: \textbf{3.40/4.00}; average mark: \textbf{86.49/100}; Comprehensive Evaluation Rank: \textbf{24/424}. Research supervisors: Associate Professor Xingyu Shi and Professor Yijia Cao.
 
-\sectiontitle{综合能力}
-\begin{tabularx}{\linewidth}{L{2.25cm}Y}
-\textbf{专业方向} & 研究兴趣为高比例新能源电力系统建模、控制与分析，以及 AI 在电力系统中的运用。\\
-\textbf{成果产出} & 已形成第一作者 SCI 三区期刊论文 1 篇、IEEE 会议论文 1 篇；发明专利进入实质审查，软件著作权已授权 4 项。\\
-\textbf{交叉基础} & 具备应用统计学大一数理训练与电气工程专业背景，兼具数学分析、高等代数、机器学习和电力系统仿真基础。\\
-\textbf{综合表现} & 全国性竞赛奖励 4 项、省部级竞赛奖励 8 项；作为长沙智碳联算科技有限责任公司股东（持股 50\%），参与软件开发与业务协调。\\
-\end{tabularx}
+\cvheading{Prior study in Applied Statistics}{Oct 2023--Jun 2024}
+School of Mathematics and Statistics, Changsha University of Science and Technology; transferred to Electrical Engineering and Automation. Coursework included Mathematical Analysis, Advanced Algebra and Analytic Geometry.
 
-\sectiontitle{教育背景}
-\begin{tabularx}{\linewidth}{L{3.0cm} L{5.1cm} L{3.8cm} Y}
-\textbf{时间} & \textbf{学校/学院} & \textbf{专业} & \textbf{成绩与说明}\\
-2024.09-2027.06 & 长沙理工大学电气与信息工程学院 & 电气工程及其自动化 & 本科在读（预计 2027.06 毕业）；前三学年平均成绩 86.49，GPA 3.40/4.0\\
-2023.10-2024.06 & 长沙理工大学数学与统计学院 & 应用统计学 & 大一修读数学分析、高等代数、解析几何、微观经济学；后转入电气工程及其自动化专业\\
-\end{tabularx}
+\cvsection{Publications}
 
-\sectiontitle{学术成果}
-\begin{tabularx}{\linewidth}{L{2.25cm}Y}
-\textbf{发表论文} &
-\begin{enumerate}
-  \item 2026.04.14 | Zicheng Wang, et al. \textbf{Impedance Prediction of PMSG in Circuit Form Under Variable Operating Points}. ACPEE 2026, IEEE 会议论文，第一作者。
-  \item 2026.05.27 | Zicheng Wang, et al. \textbf{Admittance Prediction for PMSG via Dimensionality-Reduced Equivalent Circuits and Support Vector Machines}. \textit{Technologies}, 2026, 14(6):323，JCR Q1，IF=5.2，中科院三区，第一作者。
-\end{enumerate}\\[-0.55em]
-\textbf{专利成果} & 2025.08 | 一种新能源系统频域建模与等效电路降阶分析方法，发明专利，实质审查。\\
-\textbf{软件著作权} & 已授权 4 项：2025.08 基于阻抗参与因子的交直流混联输电系统振荡仿真与分析系统 V1.0；2025.10 常规矩阵变换器的故障诊断系统 V1.0；新能源设备导纳智能预测与分析软件 V1.0；嵌入式社区养老服务站资源优化系统 V1.0。\\
-\textbf{大创项目} & 基于阻抗参与因子的交直流混联输电系统振荡机理解析与弱阻尼环节定位，已结题。\\
-\end{tabularx}
+\textbf{Peer-reviewed papers}
 
-\sectiontitle{科研经历}
-\entryhead{新能源设备阻抗/导纳建模与智能预测研究}{2025.01--2026.04}{第一作者论文方向}
-\begin{itemize}
-  \item 围绕 PMSG 变工况频域建模，参与运行点采样、频域响应生成与模型参数降阶，构建可解释的等效电路表示。
-  \item 结合支持向量机预测不同工况的电路参数，服务并网稳定性快速分析；相关成果形成第一作者期刊论文及 IEEE 会议论文各 1 篇。
-\end{itemize}
-\vspace{0.22em}
-\entryhead{大学生创新创业项目：交直流混联系统振荡分析}{2024.12--2026.04}{已结题}
-\begin{itemize}
-  \item 面向交直流混联输电系统，开展频域数据拟合、等效电路转换与降阶分析，结合阻抗参与因子研究振荡机理及弱阻尼环节定位。
-  \item 产出新能源系统频域建模与等效电路降阶分析发明专利（实质审查）及交直流混联系统振荡仿真与分析软著（已授权）各 1 项。
-\end{itemize}
+\cvpublication{1}{\textbf{Zicheng Wang}, Duange Guo, Xingyu Shi, Haoren Luo, Yanjian Peng, and Shuaihu Li. ``Admittance Prediction for PMSG via Dimensionality-Reduced Equivalent Circuits and Support Vector Machines.'' \textit{Technologies}, vol. 14, no. 6, article 323, 2026 (JCR Q1; IF 5.2; CAS Zone 3). \href{https://doi.org/10.3390/technologies14060323}{doi:10.3390/technologies14060323}. Published online: 27 May 2026.}
+
+\cvpublication{2}{\textbf{Zicheng Wang}, Duange Guo, Xingyu Shi, and Yanjian Peng. ``Impedance Prediction of PMSG in Circuit Form Under Variable Operating Points.'' \textit{2026 11th Asia Conference on Power and Electrical Engineering (ACPEE)}, IEEE, pp. 388--392, 2026. \href{https://doi.org/10.1109/ACPEE69242.2026.11524472}{doi:10.1109/ACPEE69242.2026.11524472}. Publication date: 14 Apr 2026.}
+
+\textbf{Published patent application}
+
+\cvpublication{3}{\textbf{Zicheng Wang}, Xingyu Shi, Duange Guo, Yijia Cao, and Yanjian Peng (inventors). ``A Method for Frequency-Domain Modelling and Equivalent-Circuit Order-Reduction Analysis of Renewable Energy Systems.'' Chinese invention patent application, \href{https://patents.google.com/patent/CN120978790A/en}{CN120978790A}. Status: Published; publication date: 18 Nov 2025. Application no. 202511086781.5; filed 5 Aug 2025. Applicant: Changsha University of Science and Technology.}
+
+\cvsection{Research experience}
+
+\cvheading{Frequency-domain modelling and learning-based prediction for renewable energy equipment}{Jan 2025--Apr 2026}
+\cvbullet{\textbf{Developed} a vector-fitting and equivalent-circuit workflow for PMSG admittance modelling under varying operating points, converting frequency responses into low-dimensional, interpretable circuit parameters.}
+\cvbullet{\textbf{Trained} RBF-kernel support-vector regression models to map operating-point features to circuit parameters and reconstruct continuous-frequency admittance responses at unseen operating points.}
+\cvbullet{In the reported test cases, representative equivalent-circuit parameter prediction reached test-set $R^2=0.9921$--$0.9988$ with MAPE of \textbf{0.51--0.76\%}; reconstructed $Y_{dd}$ responses showed magnitude RMSE of \textbf{0.28--1.00 dB} and phase RMSE of \textbf{0.54--2.03$^\circ$}.}
+\cvbullet{The work produced the two first-author publications listed above.}
 
 \newpage
-\sectiontitle{竞赛荣誉}
-\begin{tabularx}{\linewidth}{L{2.25cm}L{10.95cm}Y}
-\textbf{学科竞赛} & 2026.08 | 第七届华数杯全国大学生数学建模竞赛 & 国家一等奖（队员）\\
- & 2025.07.25 | 中国电机工程学会杯全国大学生电工数学建模竞赛 & 国家一等奖（队长）\\
- & 2026.07.18 | 中国电机工程学会杯全国大学生电工数学建模竞赛 & 国家二等奖（队长）\\
- & 2026.06 | 第五届全国大学生数据统计与分析竞赛 & 二等奖（队员）\\
- & 2025.05.03 | 美国大学生数学建模竞赛（MCM） & Successful Participant（世界级，队长）\\
- & 2026.06.29 | 全国大学生统计建模大赛 & 湖南省二等奖（队长）\\
- & 2025.08.01 | 全国大学生统计建模大赛 & 湖南省三等奖（队员）\\
- & 2026.05.01 | 全国大学生能源经济学术创意大赛 & 湖南省二等奖（队长）\\
- & 2025.12.01 | 全国大学生数学建模竞赛 & 湖南省三等奖（队长）\\
- & 2025.04.30 | 正大杯全国大学生市场调查与分析大赛 & 湖南省一等奖（队员）\\
- & 2025.12.05 | 中国国际大学生创新大赛（原互联网+） & 湖南省三等奖（队长）\\
- & 2026.06.03 | 金种子杯大学生创业大赛 & 优胜奖（主要成员）\\
- & 2024.12.15 | 湖南省普通本科高校一校一书一经典、精读、经世阅读推广活动 & 优秀读书报告二等奖（个人）\\[0.12em]
-\textbf{奖学金} & 2024--2025 学年：长沙理工大学学习科技竞赛奖单项奖学金；优秀学生二等奖学金；三等奖学业奖学金；文艺活动优秀奖单项奖学金 & \\
-\textbf{荣誉称号} & 2024--2025 学年：长沙理工大学三好学生；“五四评优”优秀团员；“五四评优”社会实践先进个人 & \\
-\end{tabularx}
 
-\sectiontitle{技能水平}
-\begin{tabularx}{\linewidth}{L{2.25cm}Y}
-\textbf{英语水平} & CET-6 462 分，具备英文论文写作和国际会议英文口头汇报经历。\\
-\textbf{专业能力} & 掌握新能源设备阻抗/导纳建模、电力系统稳定性分析、构网/跟网控制模型学习与拆解；能够使用 MATLAB 搭建风机及逆变器稳态运行点模型，并开展 Simulink/PSCAD 电磁暂态仿真学习与初步建模。\\
-\textbf{编程建模} & 具备 MATLAB、Python/机器学习、深度学习与电力系统交叉建模经验，正在探索 Agent 与 PSCAD 交互自动生成仿真模型。\\
-\textbf{软件工具} & 熟练使用 VS Code、MATLAB/Simulink、Office、Visio、EndNote、AxMath、TeXstudio、Codex；能够使用 SPSS；\newline 使用过 PSCAD 和 PowerFactory。\\
-\textbf{写作能力} & 具有 SCI 期刊论文、IEEE 会议论文、专利、软著材料、大创开题/结题报告等科研材料写作经验。\\
-\textbf{综合素质} & C1 驾驶证；普通话二级乙等；兴趣特长包括视频剪辑、户外徒步、骑行与做饭。\\
-\end{tabularx}
+\cvsection{Research experience (continued)}
 
-\sectiontitle{创新创业与实践}
-\entryhead{长沙智碳联算科技有限责任公司}{2025.12.22-至今}{股东（持股 50\%）/软件开发}
-\begin{itemize}
-  \item 参与面向电力市场辅助服务、调频交易与市场出清分析场景的软件产品设计，负责合作关系协调、需求沟通与软件开发。
-  \item 将业务侧调频服务需求转化为算法模块、软件功能和交付方案，积累电力市场、数据处理与工程软件开发经验。
-\end{itemize}
-\tightgap
+\cvheading{Oscillation analysis of hybrid AC/DC transmission systems}{Dec 2024--Apr 2026}
+\cvbullet{\textbf{Completed} an undergraduate innovation project on oscillation mechanisms and weakly damped component identification using frequency-domain fitting, equivalent-circuit conversion and model reduction.}
+\cvbullet{\textbf{Applied} impedance participation analysis to locate weakly damped components; outputs included the published Chinese invention patent application listed above and a registered oscillation-analysis software work.}
 
-\entryhead{沐风学习团队教育帮扶与学习互助实践}{2024.09.02-至今}{核心成员}
-\begin{itemize}
-  \item 作为长沙理工大学电网防灾减灾全国重点实验室沐风学习团队核心成员，参与面向本科生的学习互助、经验分享与教育帮扶工作。
-  \item 团队长期组织课程答疑、科研入门分享和朋辈帮扶，相关事迹获长沙理工大学官微推送，并被多家媒体报道。
-  \item 参与学习资源沉淀、活动组织与宣传协同，将个人科研训练、竞赛经验转化为面向低年级同学的可复用学习支持。
-\end{itemize}
-\tightgap
 
-\entryhead{实践与志愿服务}{2025.11.30-至今}{社会实践}
-\begin{itemize}
-  \item 株洲大唐华银火力发电厂实习，了解火力发电生产流程、电气设备运行与安全管理要求，形成对传统电源侧运行逻辑和新能源并网问题的对照认识。
-  \item 志愿服务时长超过 80 小时，参与校内外志愿服务与公益实践。
-\end{itemize}
+\cvsection{Technical skills}
+\cvbullet{\textbf{Power-system modelling:} frequency-domain impedance/admittance modelling, vector fitting, equivalent-circuit reduction, steady-state operating-point calculation, impedance participation analysis and stability analysis.}
+\cvbullet{\textbf{Programming and AI methods:} MATLAB, Python, support-vector regression, data processing and exploratory Agent/MCP workflows for engineering simulation.}
+\cvbullet{\textbf{Simulation:} MATLAB/Simulink; PSCAD (introductory EMT model development); PowerFactory (introductory); study of grid-following and grid-forming converter models.}
+\cvbullet{\textbf{Research communication:} English journal and conference writing, an international-conference oral presentation, and patent/software documentation.}
 
-\sectiontitle{学生工作}
-\begin{tabularx}{\linewidth}{L{3.0cm}L{4.95cm}L{2.15cm}Y}
-2024.09-至今 & 电气工程及其自动化班级 & 文体委员 & 协助组织班级文体活动、赛事参与和集体建设工作，强化班级凝聚力与活动执行效率。\\
-\end{tabularx}
+\cvsection{Selected honours and awards}
+\cvbullet{\textbf{Competition record:} four national-level awards and eight provincial/ministerial-level awards across electrical-engineering, mathematical-modelling, statistics, energy-economics and innovation-and-entrepreneurship competitions.}
+\cvbullet{\textbf{National First Prize}, CSEE Cup National Undergraduate Electrical Engineering Mathematical Modeling Competition, 2025; team leader.}
+\cvbullet{\textbf{National Second Prize}, CSEE Cup National Undergraduate Electrical Engineering Mathematical Modeling Competition, 2026; team leader.}
+\cvbullet{\textbf{National First Prize}, 7th Huashu Cup Mathematical Modeling Competition for University Students, 2026; team member.}
+\cvbullet{\textbf{Hunan Provincial Second Prize}, National University Student Energy Economics Academic Creativity Competition, 2026; team leader.}
+\cvbullet{\textbf{Second-Class Outstanding Student Scholarship} and \textbf{Third-Class Academic Scholarship}, Changsha University of Science and Technology, academic year 2024--2025.}
+
+\cvsection{Software copyrights}
+\cvbullet{\textbf{Four registered software copyrights in China} covering impedance-participation-based oscillation analysis, matrix-converter fault diagnosis, renewable-equipment admittance prediction and community elderly-care resource optimisation.}
+
+\cvsection{Additional experience}
+\cvheading{Changsha Zhitan Liansuan Technology Co., Ltd.}{Dec 2025--Present}
+Shareholder and software contributor; participated in software development, requirements discussions and collaboration coordination for power-market ancillary services, frequency regulation and market-clearing analysis.
+
+\cvheading{Mu Feng peer-learning team, Changsha University of Science and Technology}{Sep 2024--Present}
+Core member organising peer learning and introductory research activities; 80+ hours of educational and community service.
+
+\cvsection{Languages}
+Chinese: native. English: CET-6 (462); English research writing and international-conference oral presentation experience.
 
 \end{document}

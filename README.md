@@ -2,7 +2,7 @@
 
 [在线主页](https://wzgig.github.io/Resume/) · [下载 PDF](resume_v2/wang-zicheng-academic-resume.pdf) · [查看 LaTeX 源码](resume_v2/wang-zicheng-academic-resume.tex)
 
-这是王子成的个人学术主页与简历仓库。主页围绕高比例新能源电力系统和 AI+电力系统，介绍研究兴趣、精选论文、研究项目与个人经历，提供完整中英文切换和中文 PDF 简历下载。
+这是王子成的个人学术主页与简历仓库。主页围绕高比例新能源电力系统和 AI+电力系统，介绍研究兴趣、精选论文、研究项目与个人经历，提供完整中英文切换和英文 Academic CV PDF 下载。
 
 > [!NOTE]
 > 公开仓库仅保留简历展示与构建所需文件。成绩单、证明材料、营业执照等本地材料已通过 `.gitignore` 排除。
@@ -59,3 +59,4 @@ xelatex -interaction=nonstopmode -halt-on-error wang-zicheng-academic-resume.tex
 ## 发布
 
 仓库使用 GitHub Pages 的 `main` 分支 `/docs` 目录发布。推送到 GitHub 后，Pages 页面会展示最新 PDF，并提供下载入口。
+
