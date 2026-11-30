@@ -59,4 +59,3 @@ xelatex -interaction=nonstopmode -halt-on-error wang-zicheng-academic-resume.tex
 ## 发布
 
 仓库使用 GitHub Pages 的 `main` 分支 `/docs` 目录发布。推送到 GitHub 后，Pages 页面会展示最新 PDF，并提供下载入口。
-
