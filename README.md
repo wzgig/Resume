@@ -13,7 +13,7 @@
 - 顶部 `EN / 中文` 切换整页语言，包括图注、辅助标签与网页标题。优先级为 URL 的 `?lang=en` / `?lang=zh`、上次选择、浏览器语言；本地存储不可用时仍可切换。
 - 研究主题标签支持点击、左右方向键、Home / End；Tab 进入当前面板。手机端提供折叠菜单，Esc 可关闭并返回菜单按钮。
 - 尊重系统“减少动态效果”设置；无第三方字体、追踪脚本或运行依赖。禁用 JavaScript 时仍能阅读完整英文正文和全部研究主题。
-- 首页插图为原创概念示意，不代表实验数据。论文标题保留原文，PDF 下载明确标为中文版。
+- 首页插图为原创概念示意，不代表实验数据。论文标题保留原文，PDF 下载明确标为英文版。
 - 参考 [PENSA 主页](https://pensa.engineering.jhu.edu/) 的学术内容组织方式，使用独立设计、个人资料与原创图形。
 
 ## 项目内容
@@ -43,7 +43,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory docs
 
 在浏览器打开 `http://127.0.0.1:8765/?lang=zh` 或 `?lang=en`。确认两种语言、研究标签、手机菜单和 PDF 下载均正常。停止预览服务时在终端按 Ctrl+C。
 
-换照片时同步更新两份 LaTeX 简历目录的 `photo.jpg`，重新编译 PDF，再将综合简历 PDF 复制到 `docs/wang-zicheng-academic-resume.pdf`。网站图片使用相同照片的压缩版本，保留自然比例。
+更新 CV 内容时，在 `resume_v2/wang-zicheng-academic-resume.tex` 中修改，使用 `pdflatex` 重新编译，然后将生成的 PDF 复制到 `docs/wang-zicheng-academic-resume.pdf`。
 
 ## 本地构建
 
@@ -51,7 +51,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory docs
 
 ```powershell
 cd resume_v2
-xelatex -interaction=nonstopmode -halt-on-error wang-zicheng-academic-resume.tex
+pdflatex -interaction=nonstopmode -halt-on-error wang-zicheng-academic-resume.tex
 ```
 
 构建完成后，PDF 会输出到 `resume_v2/wang-zicheng-academic-resume.pdf`。
